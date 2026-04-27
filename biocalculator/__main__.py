@@ -20,6 +20,7 @@ from PySide6.QtWidgets import (
 from matplotlib.figure import Figure
 from matplotlib.backends.backend_qt5agg import FigureCanvasQTAgg as FigureCanvas
 from matplotlib.backends.backend_qt5agg import NavigationToolbar2QT as NavigationToolbar
+from qt_material import apply_stylesheet
 
 
 from biocalculator.util import karber
@@ -378,5 +379,6 @@ class LD50Calculator(QMainWindow):
 if __name__ == "__main__":
     app = QApplication(sys.argv)
     window = LD50Calculator()
+    apply_stylesheet(app, theme="dark_teal.xml")
     window.show()
     sys.exit(app.exec())
